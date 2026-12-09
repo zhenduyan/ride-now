@@ -17,7 +17,7 @@ As a road cyclist myself, cycling is how I improve my wellness, build community,
 ## Screenshots
 <img width="428" height="809" alt="Screenshot 2026-12-08 at 8 45 37 PM" src="https://github.com/user-attachments/assets/a7607431-0c1a-4371-b255-d454a8608c22" />
 <img width="445" height="805" alt="Screenshot 2026-12-08 at 8 47 22 PM" src="https://github.com/user-attachments/assets/1bd67d98-94d4-49a9-bd9e-bc18db7c3c4f" />
-<img width="451" height="804" alt="Screenshot 2026-12-08 at 8 47 37 PM" src="https://github.com/user-attachments/assets/aa08cf0e-6e19-472f-b36c-8b46809c3dfc" />
+<img width="407" height="770" alt="Screenshot 2026-12-08 at 9 00 58 PM" src="https://github.com/user-attachments/assets/ade2321c-8186-4aac-b842-0fcbfacd7e82" />
 <img width="409" height="805" alt="Screenshot 2026-12-08 at 8 50 06 PM" src="https://github.com/user-attachments/assets/673980dd-bf10-43b0-844b-80853c58a0db" />
 
 
